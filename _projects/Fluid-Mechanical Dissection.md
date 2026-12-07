@@ -8,9 +8,7 @@ image: /assets/images/function-graph.png
 
 
 As part of a class project we are taking apart a craftsman 2s trimmer.  Me, Charlotte Tama, Johana Steward, and Yhanna Priester divided the work by 1) all working during our assigned lab sessions to take apart the weed whacker 2) making a voiceover for the parts of the dissection video that we helped with 3) writing the script for the component of the video we were assigned. 
-## Bellow are the proposed role assignments
-Our presentation covers six main parts:
-
+## Below are the proposed role assignments
 1. **How every component works together** (Esme)
    - Pull → spark plug/magnet system → cylinder → piston → rotates the flywheel → spinning connects to the end of the weed whacker
 2. **Focus on one component**
@@ -21,6 +19,8 @@ Our presentation covers six main parts:
 5. **Calculation explanation** (Charlotte)
 6. **Concentration on what if we changed one part** (Vanessa and Johana)
 
+I took on the majority of the editing and making visuals. 
+## Teardown Video
 <div style="margin: 15px 0;">
   <iframe width="100%" height="480"
     src="https://www.youtube.com/embed/hmDie4D2hu8"
@@ -28,7 +28,6 @@ Our presentation covers six main parts:
     allowfullscreen>
   </iframe>
 </div>
-
 
 
 
