@@ -20,7 +20,7 @@ As part of a class project we are taking apart a craftsman 2s trimmer.  Me, Char
 6. **Concentration on what if we changed one part** (Vanessa and Johana)
 
 I took on the majority of the editing and making visuals. 
-## Teardown Video
+## Teardown & Fluid-Mechanical Dissection Video
 <div style="margin: 15px 0;">
   <iframe width="100%" height="480"
     src="https://www.youtube.com/embed/hmDie4D2hu8"
@@ -29,8 +29,12 @@ I took on the majority of the editing and making visuals.
   </iframe>
 </div>
 
-
-
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+<div style="margin: 15px 0;">
+  <iframe width="100%" height="480"
+    src="https://www.youtube.com/embed/dQ-X315Y67o"
+    style="max-width:854px; aspect-ratio:16/9; height:auto; border-radius:8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"
+    allowfullscreen>
+  </iframe>
+</div>
 
 
